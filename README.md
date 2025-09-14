@@ -1,0 +1,2 @@
+# JavascriptExercises
+my js projects
